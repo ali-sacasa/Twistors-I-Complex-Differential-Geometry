@@ -4,6 +4,9 @@
 
 This is the computational laboratory for the course **Twistors I**. It follows the author's lecture notes, *Topología Diferencial Dinámica y Geometría Diferencial Compleja — Twistores I, con aplicaciones a ecuaciones diferenciales en derivadas parciales no lineales* (v0.1, 2026). The notes build twistor theory in five steps:
 
+📘 **Lecture notes (Spanish, 142 pp.):** [`notes/Twistores-I_Sacasa-Cespedes_v0.1.pdf`](notes/Twistores-I_Sacasa-Cespedes_v0.1.pdf)
+
+
 | Part | Topic | In this repository |
 |---|---|---|
 | I | Dynamics of metrics: the space $\mathscr{M}(M)$, Hilbert–Einstein and Yamabe functionals, the Lichnerowicz Laplacian, Ricci flow and Perelman's entropies, Bochner vanishing | Notebook: discrete Liouville / metric-flow experiments |
@@ -58,6 +61,16 @@ The scalar field is singular exactly on the light cone of a point: $\Phi$ is the
 [`ProjectiveFluxesCompactification.ipynb`](ProjectiveFluxesCompactification.ipynb) covers the Riemann sphere $\mathbb{CP}^1$ as the compactification of $\mathbb{C}$ by stereographic projection, discrete Liouville and metric-flow experiments on Delaunay graphs (Part I), sections of $\mathcal{O}(n)$, and Möbius transformations.
 
 ---
+
+## Repository layout
+
+```
+notes/        lecture notes (PDF, Spanish)
+twistor_lab/  spinors, incidence & Klein quadric, Euclidean fibration, Penrose transform
+tests/        48 tests (numerical and exact)
+scripts/      figures.py, which regenerates assets/
+ProjectiveFluxesCompactification.ipynb   original notebook
+```
 
 ## Running
 

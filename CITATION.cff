@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Twistors I: Complex Differential Geometry — Computational Laboratory"
+type: software
+authors:
+  - family-names: "Sacasa Céspedes"
+    given-names: "Sebastián Alí"
+    email: "sebastian.sacasa@ucr.ac.cr"
+    affiliation: "Universidad de Costa Rica"
+    orcid: "https://orcid.org/0009-0008-9145-2016"
+repository-code: "https://github.com/ali-sacasa/Twistors-I-Complex-Differential-Geometry"
+abstract: "Computational laboratory and lecture notes for Twistors I: incidence, Klein quadric, the twistor fibration CP3 -> S4 and the Penrose transform, with exact checks."
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-ND-4.0
+date-released: "2026-12-04"
+keywords:
+  - "twistor theory"
+  - "complex geometry"
+  - "spinors"
+  - "Penrose transform"

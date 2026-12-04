@@ -129,3 +129,17 @@ The course also sketches a bridge between twistor theory, complex differential g
 - A. F. Roldán López de Hierro, *Hipersuperficies y operador de Dirac*, PhD thesis, Universidad de Granada (2003). [Repository](https://digibug.ugr.es/handle/10481/4430)
 - [CERN Document Server, record 585782](https://cds.cern.ch/record/585782/files/CM-P00040369.pdf).
 
+---
+
+## License and citation
+
+© 2026 Sebastián Alí Sacasa Céspedes. **Free for research, teaching and personal use. Commercial use requires a licence.**
+
+| What | Licence |
+|---|---|
+| Source code | [PolyForm Noncommercial 1.0.0](LICENSE) |
+| Lecture notes (`notes/`), figures and README | [CC BY-NC-ND 4.0](LICENSE-DOCS) |
+
+You may read, run, share and cite this work for any non-commercial purpose, with attribution. Any commercial use needs a separate licence from the author(s), including use inside a company product or service, paid consulting, or redistribution of the written material. See [COMMERCIAL.md](COMMERCIAL.md); enquiries to sebastian.sacasa@ucr.ac.cr.
+
+To cite it, use GitHub's **"Cite this repository"** button, which reads [`CITATION.cff`](CITATION.cff).
